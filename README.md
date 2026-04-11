@@ -1,1 +1,1 @@
-# CodeAlpha_E-commerce
+# E-commerce
